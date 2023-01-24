@@ -1,0 +1,7 @@
+*[Appetizers](https://tuscanycuisine.com/Appetizers/Antipasti1.htm)![Grilled Calamari](https://tuscanycuisine.com/Calamari.jpg)
+*[Salad](https://tuscanycuisine.com/Salad/Salads.html)![Shrimp Salad](http://www.tuscanycuisine.com/yahoo_site_admin1/assets/images/DSCN00511.88214311_std.jpg)
+*[Italian Breads](https://tuscanycuisine.com/pane/Pane.html)![Italian Breads](https://tuscanycuisine.com/pane/Cottoalegna.JPG)
+* [Soup](https://tuscanycuisine.com/zuppa/Soups.html)![Soups](http://tuscanycuisine.com/zuppa/Pumpkinsoup.jpg)
+*[Pasta](https://tuscanycuisine.com/Pasta/Paste.html)![Pasta](http://tuscanycuisine.com/Pasta/Taglionicuttle.jpg)
+* [Entree'](https://tuscanycuisine.com/Entree/Secondi.html)![Entrees](https://tuscanycuisine.com/Entree/filet2014)
+*[Desserts](https://tuscanycuisine.com/dolci/dolci.html)![Dessert](http://tuscanycuisine.com/dolci/spumone)
