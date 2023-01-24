@@ -3,5 +3,5 @@
 *[Italian Breads](https://tuscanycuisine.com/pane/Pane.html)![Italian Breads](https://tuscanycuisine.com/pane/Cottoalegna.JPG)<br><br>
 * [Soup](https://tuscanycuisine.com/zuppa/Soups.html)![Soups](http://tuscanycuisine.com/zuppa/Pumpkinsoup.jpg)<br><br>
 *[Pasta](https://tuscanycuisine.com/Pasta/Paste.html)![Pasta](http://tuscanycuisine.com/Pasta/Taglionicuttle.jpg)<br><br>
-* [Entree'](https://tuscanycuisine.com/Entree/Secondi.html)![Entrees](https://tuscanycuisine.com/Entree/filet2014)<br><br>
-*[Desserts](https://tuscanycuisine.com/dolci/dolci.html)!![Dessert](http://tuscanycuisine.com/dolci/walnutchocolatechip)<br><br>
+* [Entree'](https://tuscanycuisine.com/Entree/Secondi.html)![Entree](https://tuscanycuisine.com/Entree/Boarstinco.jpg)<br><br>
+*[Desserts](https://tuscanycuisine.com/dolci/dolci.html)![Dessert](https://tuscanycuisine.com/dolci/tortino.JPG)<br><br>
